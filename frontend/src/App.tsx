@@ -1,7 +1,7 @@
 import "./App.css";
 import { useState } from "react";
 import CreateDev from "./components/CreateDev";
-import DevList from "./components/Devlist";
+import DevList from "./components/DevList";
 
 function App() {
   const [refresh, setRefresh] = useState(0);

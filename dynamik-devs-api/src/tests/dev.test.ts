@@ -1,7 +1,16 @@
+import { prisma } from "../lib/prisma";
 import request from "supertest";
 import app from "../app";
 
 describe("Developer API", () => {
+
+  beforeEach(async () => {
+    await prisma.developer.deleteMany();
+  });
+
+  afterAll(async () => {
+    await prisma.$disconnect();
+  });
 
   it("should create a developer", async () => {
     const uniqueNickname = "mariajoao_" + Date.now();
@@ -35,7 +44,7 @@ describe("Developer API", () => {
       .post("/devs")
       .send({
         nickname: duplicateNickname,
-        name: "Test2",
+        name: "TestTwo",
         birth_date: "1996-06-27",
         stack: ["Node"]
       });

@@ -1,6 +1,8 @@
 node_modules
-dist
 .env
+dist
 coverage
-cypress/videos
-cypress/screenshots
+
+# Cypress
+frontend/cypress/videos
+frontend/cypress/screenshots

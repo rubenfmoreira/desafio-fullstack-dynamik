@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:3000";
+const API_URL = "http://backend:3000";
 
 export async function fetchDevelopers() {
   const response = await fetch(`${API_URL}/devs`);
